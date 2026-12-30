@@ -21,6 +21,90 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Draw my pixel icons
+        shell: python3 {0}
+        run: |
+          import os
+
+          # Each letter is one square. A dot is empty.
+          COLORS = {
+              "1": "#9be9a8", "3": "#30a14e", "4": "#1f7a3a",  # greens
+              "P": "#a371f7", "B": "#d2a8ff",                  # purples
+              "K": "#161b22", "E": "#ffffff", "R": "#f778ba",  # black, white, pink
+          }
+          BLINK = "BE"  # squares with these letters blink
+
+          DRAWINGS = """
+          hello projects progress
+          333333333333 .....PP..... .....PP.....
+          3KKKKKKKKKK3 ....PPPP.... .....33.....
+          3KKKKKKKKKK3 ...333333... ..33333333..
+          3KK1KKKK1KK3 ...333333... .3333333333.
+          3KK1KKKK1KK3 ...33EE33... .33EE33EE33.
+          3KKKKKKKKKK3 ...33EE33... 333EE33EE333
+          3KK1KKKK1KK3 ...333333... 333333333333
+          3KKK1111KKB3 ..33333333.. .3333333333.
+          3KKKKKKKKKK3 .P33333333P. .3341414133.
+          333333333333 PP33333333PP ..33333333..
+          ....3333.... PP..1BB1..PP ...4....4...
+          ..33333333.. .....BB..... ..44....44..
+
+          experience education certifications
+          ............ ............ PPP......PPP
+          ....PPPP.... .....PP..... .PPP....PPP.
+          ....P..P.... ...PPPPPP... ..PPP..PPP..
+          333333333333 .PPPPPPPPPP. ...PPPPPP...
+          333333333333 PPPPPPPPPPPP ...333333...
+          333333333333 .PPPPPPPPPP1 ..33333333..
+          44444PP44444 ...PPPPPP..1 .3331111333.
+          33333PP33333 ..3.PPPP.3.1 .3311111133.
+          333333333333 ..333..333.1 .3311111133.
+          333333333333 ..33333333.1 .3331111333.
+          333333333333 ...333333..B ..33333333..
+          ............ ............ ...333333...
+
+          skills contact snake
+          .......33... ............ ............
+          ......33.... 333333333333 .PPPPPPPP...
+          .....333...3 311333333113 .PPPPPPPP...
+          .....333..33 331133331133 .PP.........
+          .....3333333 333113311333 .PP.........
+          .....333333. 333311113333 .PPPPPPPPPP.
+          ....33333... 333331133333 .PPPPPPPPPP.
+          ...333...... 333333333333 .........PP.
+          ..333....... 333333333333 ...PPPPPPPP.
+          .333........ 333333333333 ..PPKPPPPPP.
+          3P3......... ............ RRPPPPPPPPP.
+          .3.......... ............ ............
+          """
+
+          STYLE = (
+              "<style>@keyframes b{0%,70%,100%{opacity:1}85%{opacity:.25}}"
+              ".b{animation:b 2.4s infinite}"
+              "@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>"
+          )
+
+          os.makedirs("dist/icons", exist_ok=True)
+          lines = DRAWINGS.strip().splitlines()
+          for start in range(0, len(lines), 14):  # each group: 1 line of names, 12 of squares, 1 empty
+              names = lines[start]
+              rows = lines[start + 1 : start + 13]
+              for i, name in enumerate(names.split()):
+                  squares = ""
+                  for y, row in enumerate(rows):
+                      for x, letter in enumerate(row.split()[i]):
+                          if letter != ".":
+                              blink = ' class="b"' if letter in BLINK else ""
+                              squares += (
+                                  f'<rect x="{x * 10}" y="{y * 10}" width="9.6" height="9.6"'
+                                  f' rx="1.6" fill="{COLORS[letter]}"{blink}/>'
+                              )
+                  with open(f"dist/icons/{name}.svg", "w") as file:
+                      file.write(
+                          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"'
+                          f' width="48" height="48">{STYLE}{squares}</svg>'
+                      )
+
       - name: Save the pictures in the output branch
         env:
           TOKEN: ${{ github.token }}
@@ -29,6 +113,6 @@ jobs:
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snake.svg snake-dark.svg
-          git commit -m "Update snake"
+          git add snake.svg snake-dark.svg icons
+          git commit -m "Update snake and icons"
           git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
