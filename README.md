@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/hello.svg" width="38" align="top" alt="" /> Hi, I'm Brayan
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Systems+Engineering+graduate+learning+AI;I+automate+boring+tasks;Looking+for+an+AI+co-op,+May+2027&amp;font=Fira+Code&amp;pause=1000&amp;width=520" alt="Systems Engineering graduate learning AI. I automate boring tasks. Looking for an AI co-op, May 2027." />
+<img src="https://readme-typing-svg.demolab.com/?lines=Systems+Engineering+graduate+learning+AI;I+automate+boring+tasks;Looking+for+an+AI+co-op,+May+2027&amp;font=Fira+Code&amp;pause=1000&amp;width=520" alt="Systems Engineering. I automate boring tasks. Looking for an AI co-op, May 2027." />
 
 <img src="https://skillicons.dev/icons?i=py,sklearn,fastapi,aws,git,linux" alt="Python, scikit-learn, FastAPI, AWS, Git, Linux" />
 
