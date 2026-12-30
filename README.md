@@ -1,8 +1,8 @@
 # <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/hello.svg" width="38" align="top" alt="" /> Hi, I'm Brayan
 
-Systems Engineering graduate learning AI. I automate boring tasks. Looking for an AI co-op, May 2027.
+<img src="https://readme-typing-svg.demolab.com/?lines=Systems+Engineering+graduate+learning+AI;I+automate+boring+tasks;Looking+for+an+AI+co-op,+May+2027&amp;font=Fira+Code&amp;pause=1000&amp;width=520" alt="Systems Engineering graduate learning AI. I automate boring tasks. Looking for an AI co-op, May 2027." />
 
-Python, scikit-learn, FastAPI, AWS, Git, Linux
+<img src="https://skillicons.dev/icons?i=py,sklearn,fastapi,aws,git,linux" alt="Python, scikit-learn, FastAPI, AWS, Git, Linux" />
 
 Systems Engineering graduate, now finishing a postgraduate program in **AI & Machine Learning at Lambton College** in Ottawa.
 I build machine learning projects and AI agents, and I bring hands-on IT operations and automation experience.
@@ -13,10 +13,10 @@ I build machine learning projects and AI agents, and I bring hands-on IT operati
 
 | Project | What it does | Tools |
 |---|---|---|
-| StayWise: Airbnb price prediction | Predicts nightly prices from 48,895 New York listings. I compared 6 models, tracked every run and registered the best one (test MAE $41.86, R² 0.50). | Python, scikit-learn, MLflow, AWS S3 |
-| MapleFreight: delivery delay prediction | Flags shipments likely to arrive late and sends the riskiest to Slack. It catches 72% of late shipments in the test set, compared with 36% for the baseline. | Python, scikit-learn, Slack webhooks |
-| AutoCV Calibrada (team of 5) | Job-matching app with an AI assistant. I wrote and tested a prompt version with stricter source citations, and ran the experiment that confirmed when the assistant should answer "no match". | Python, LLM evaluation, RAG |
-| CineAssist (team of 6) | Movie recommendation chatbot. I built the language detection and translation module, which supports 5 languages besides English. | Python, Hugging Face Transformers |
+| <a href="https://github.com/brayanroncancio12/Staywise_Airbnb_Price_Prediction">StayWise: Airbnb price prediction</a> | Predicts nightly prices from 48,895 New York listings. I compared 6 models, tracked every run and registered the best one (test MAE $41.86, R² 0.50). | Python, scikit-learn, MLflow, AWS S3 |
+| <a href="https://github.com/brayanroncancio12/maplefreight-delay-prediction">MapleFreight: delivery delay prediction</a> | Flags shipments likely to arrive late and sends the riskiest to Slack. It catches 72% of late shipments in the test set, compared with 36% for the baseline. | Python, scikit-learn, Slack webhooks |
+| <a href="https://github.com/aleistrying/autocv-calibrada">AutoCV Calibrada</a> (team of 5) | Job-matching app with an AI assistant. I wrote and tested a prompt version with stricter source citations, and ran the experiment that confirmed when the assistant should answer "no match". | Python, LLM evaluation, RAG |
+| <a href="https://github.com/aleistrying/Capstone-Project-AI-ML">CineAssist</a> (team of 6) | Movie recommendation chatbot. I built the language detection and translation module, which supports 5 languages besides English. | Python, Hugging Face Transformers |
 
 ## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/progress.svg" width="30" align="top" alt="" /> In progress
 
@@ -63,7 +63,7 @@ A **personal AI agent** in Python that runs on a local LLM (Ollama). I am writin
 
 ## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/contact.svg" width="30" align="top" alt="" /> Contact
 
-![LinkedIn: connect with me](https://www.linkedin.com/in/brayan-roncancio)
+<a href="https://www.linkedin.com/in/brayan-roncancio"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge" alt="LinkedIn: connect with me" /></a>
 
 I speak English and Spanish.
 
