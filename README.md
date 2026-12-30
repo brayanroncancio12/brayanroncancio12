@@ -1,4 +1,4 @@
-# Hi, I'm Brayan 👋
+# <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/hello.svg" width="38" align="top" alt="" /> Hi, I'm Brayan
 
 Systems Engineering graduate learning AI. I automate boring tasks. Looking for an AI co-op, May 2027.
 
@@ -9,7 +9,7 @@ I build machine learning projects and AI agents, and I bring hands-on IT operati
 
 **Looking for an AI, machine learning, automation or data co-op starting May 2027. Open to relocating anywhere in Canada.**
 
-## 🚀 Featured projects
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/projects.svg" width="30" align="top" alt="" /> Featured projects
 
 | Project | What it does | Tools |
 |---|---|---|
@@ -18,11 +18,11 @@ I build machine learning projects and AI agents, and I bring hands-on IT operati
 | AutoCV Calibrada (team of 5) | Job-matching app with an AI assistant. I wrote and tested a prompt version with stricter source citations, and ran the experiment that confirmed when the assistant should answer "no match". | Python, LLM evaluation, RAG |
 | CineAssist (team of 6) | Movie recommendation chatbot. I built the language detection and translation module, which supports 5 languages besides English. | Python, Hugging Face Transformers |
 
-## 🤖 In progress
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/progress.svg" width="30" align="top" alt="" /> In progress
 
 A **personal AI agent** in Python that runs on a local LLM (Ollama). I am writing the agent loop myself instead of using a framework, with folder access limited by an allow-list.
 
-## 💼 Experience
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/experience.svg" width="30" align="top" alt="" /> Experience
 
 **IT Associate, PayJoy** | Bogotá, Colombia | Sep to Dec 2025
 - Main IT contact for the Colombia team, and support for teams in other countries on Windows, macOS and Linux.
@@ -38,12 +38,12 @@ A **personal AI agent** in Python that runs on a local LLM (Ollama). I am writin
 - Worked with clients to understand their needs and offer technology solutions.
 - Coordinated with vendors and suppliers.
 
-## 🎓 Education
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/education.svg" width="30" align="top" alt="" /> Education
 
 - **Postgraduate Certificate, Artificial Intelligence & Machine Learning**, Lambton College, Ottawa | Jan 2026 to present
 - **Bachelor's degree, Systems Engineering**, Universidad Jorge Tadeo Lozano, Bogotá | Mar 2025
 
-## 📜 Certifications
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/certifications.svg" width="30" align="top" alt="" /> Certifications
 
 - Introduction to Cybersecurity, Cisco Networking Academy (2026)
 - GitHub Foundations, GitHub (2025)
@@ -52,7 +52,7 @@ A **personal AI agent** in Python that runs on a local LLM (Ollama). I am writin
 - DevOps Certified Associate, ITCertificate (2024)
 - Project Management Foundations: Requirements, LinkedIn Learning (2026)
 
-## 🧰 Skills
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/skills.svg" width="30" align="top" alt="" /> Skills
 
 - **Machine learning:** Python, pandas, scikit-learn, MLflow
 - **AI applications:** tool calling, prompt evaluation, Ollama
@@ -61,11 +61,13 @@ A **personal AI agent** in Python that runs on a local LLM (Ollama). I am writin
 - **IT operations:** Windows, macOS, Linux, device management, Google Workspace, Jira
 - **Cybersecurity:** endpoint protection (EDR), least-privilege access, cybersecurity fundamentals
 
-## 📫 Contact
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/contact.svg" width="30" align="top" alt="" /> Contact
 
-LinkedIn · I speak English and Spanish
+![LinkedIn: connect with me](https://www.linkedin.com/in/brayan-roncancio)
 
-## 🐍 Before you go
+I speak English and Spanish.
+
+## <img src="https://raw.githubusercontent.com/brayanroncancio12/brayanroncancio12/output/icons/snake.svg" width="30" align="top" alt="" /> Before you go
 
 This snake eats my GitHub contributions. Every day I code, I feed it.
 
